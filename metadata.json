@@ -1,0 +1,5 @@
+{
+  "name": "FairFlow: AI in SDLC",
+  "description": "A comprehensive educational platform demonstrating how AI is used to identify and reduce bias in the Software Development Life Cycle, featuring a live Gemini-powered bias detector.",
+  "requestFramePermissions": []
+}
